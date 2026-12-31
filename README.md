@@ -47,7 +47,7 @@ It was built to not *look* like a bot:
 | ⏱️ **Human-like timing** | Clock-aware "thinking": opening theory is fast, busy middlegames and endgames take longer, random pauses and the occasional long think. |
 | 🖱️ **Human-like mouse** | The cursor glides to the piece along a curved path, hesitates, presses, makes tiny movements while holding, then clicks the target square. |
 | 🧠 **Knows the position** | Replays the full move list so the engine understands repetition, castling and promotion. |
-| 🏠 **100% local** | No network requests of its own, no analytics, no accounts. Everything stays in your browser. |
+| 🏠 **Runs locally** | Stockfish runs in your browser; nothing is sent anywhere. No analytics, no accounts, no backend. |
 | 🎨 **Clean panel** | Small floating panel in the page, draggable and collapsible, with score, best move and planned think time. |
 
 ---
@@ -86,6 +86,10 @@ git clone https://github.com/salo-yek/bot-beater.git
 
 Open any game on Chess.com and the **Bot Beater** panel appears in the bottom-left
 corner of the page.
+
+<div align="center">
+<img src="assets/panel.png" alt="The Bot Beater panel: auto-play, speed, show best move, human timing, clock/fixed, strength slider, score and status" width="230">
+</div>
 
 | Control | What it does |
 | --- | --- |
@@ -159,7 +163,7 @@ chess.com page (MAIN world)          extension content script            hidden 
 | `offscreen` | Runs the Stockfish worker in a hidden page. |
 | `scripting` | Re-injects the scripts when Chess.com navigates without a full reload. |
 
-No remote code, no analytics, no network calls from the extension itself.
+The engine runs locally in WebAssembly. No remote code, no analytics, nothing is sent anywhere; the only network traffic is the Chess.com page itself loading.
 
 ### Project layout
 
@@ -220,8 +224,8 @@ choice, not the engine's top line".
 <details>
 <summary><b>Does it collect any data?</b></summary>
 
-No. The only network traffic is the page itself loading chess.com. The engine runs
-locally in WebAssembly.
+No. The extension makes no requests of its own — the only network traffic is the
+Chess.com page itself. The engine runs locally in WebAssembly.
 </details>
 
 <details>

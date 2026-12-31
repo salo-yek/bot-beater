@@ -60,8 +60,8 @@
       #score { font-weight: 700; }
       #status { color: #c9c6c1; min-height: 1.4em; }
     </style>
-    <svg id="arrow" viewBox="0 0 8 8" hidden>
-      <path fill="#f0a020" fill-opacity=".85"/>
+    <svg id="arrow" viewBox="0 0 8 8" hidden preserveAspectRatio="none">
+      <path fill="#f0a020" fill-opacity=".82" stroke="#f0a020" stroke-opacity=".82" stroke-width=".06" stroke-linejoin="round" stroke-linecap="round"/>
     </svg>
     <section id="panel" aria-label="Bot Beater">
       <header><b>Bot Beater</b><button id="fold"></button></header>
@@ -199,11 +199,16 @@
     const [x2, y2] = point(result.move.slice(2, 4));
     const len = Math.hypot(x2 - x1, y2 - y1);
     const ux = (x2 - x1) / len, uy = (y2 - y1) / len;
-    const at = (along, across) => `${x1 + ux * along - uy * across},${y1 + uy * along + ux * across}`;
-    const neck = len - 0.4;
+    const at = (along, across) => `${(x1 + ux * along - uy * across).toFixed(3)},${(y1 + uy * along + ux * across).toFixed(3)}`;
+    const start = 0.2;                 // leave the piece on the from-square visible
+    const neck = len - 0.52;           // where the head starts
+    const tip = len - 0.04;
+    const shaft = 0.085, head = 0.3;
+    // Same shape as chess.com's own best-move arrow: a slim shaft and a wide,
+    // rounded triangular head. Round joins are set on the SVG element.
     $("#arrow path").setAttribute(
       "d",
-      `M${at(0.3, 0.1)} L${at(neck, 0.1)} L${at(neck, 0.26)} L${at(len, 0)} L${at(neck, -0.26)} L${at(neck, -0.1)} L${at(0.3, -0.1)}Z`
+      `M${at(start, -shaft)} L${at(neck, -shaft)} L${at(neck, -head)} L${at(tip, 0)} L${at(neck, head)} L${at(neck, shaft)} L${at(start, shaft)}Z`
     );
   }
 
