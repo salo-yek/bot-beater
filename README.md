@@ -7,9 +7,7 @@
 **A Stockfish 19 assistant for Chess.com that plays like a person.**
 Runs entirely on your computer. No servers, no accounts, no telemetry.
 
-[![Latest release](https://img.shields.io/github/v/release/salo-yek/bot-beater?style=for-the-badge&color=7cae4a&labelColor=1f1d1b)](https://github.com/salo-yek/bot-beater/releases/latest)
-[![Chrome](https://img.shields.io/badge/Chrome-116%2B-7cae4a?style=for-the-badge&labelColor=1f1d1b&logo=googlechrome&logoColor=white)](https://github.com/salo-yek/bot-beater/releases/latest)
-[![License](https://img.shields.io/badge/License-GPL--3.0-7cae4a?style=for-the-badge&labelColor=1f1d1b)](LICENSE-GPL-3.0.txt)
+[Latest release](https://github.com/salo-yek/bot-beater/releases/latest) · [Chrome 116+](https://github.com/salo-yek/bot-beater/releases/latest) · [GPL-3.0](LICENSE-GPL-3.0.txt)
 
 [**Download**](#-download) · [**Install**](#-install) · [**Features**](#-features) · [**How it works**](#-how-it-works) · [**FAQ**](#-faq) · [**Disclaimer**](#-educational-use--fair-play)
 
