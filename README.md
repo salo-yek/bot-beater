@@ -11,7 +11,7 @@ Runs entirely on your computer. No servers, no accounts, no telemetry.
 [![Chrome 116+](https://shieldcn.dev/badge/Chrome-116%2B-27272a.svg?variant=secondary&mode=dark&radius=999&logo=googlechrome)](https://github.com/salo-yek/bot-beater/releases/latest)
 [![License GPL-3.0](https://shieldcn.dev/badge/License-GPL--3.0-27272a.svg?variant=secondary&mode=dark&radius=999)](LICENSE-GPL-3.0.txt)
 
-[**Download**](#-download) · [**Install**](#-install) · [**Features**](#-features) · [**How it works**](#-how-it-works) · [**FAQ**](#-faq) · [**Disclaimer**](#-educational-use--fair-play)
+[![Download](assets/nav-download.svg)](#-download) [![Install](assets/nav-install.svg)](#-install) [![Features](assets/nav-features.svg)](#-features) [![How it works](assets/nav-how-it-works.svg)](#-how-it-works) [![FAQ](assets/nav-faq.svg)](#-faq) [![Disclaimer](assets/nav-disclaimer.svg)](#-educational-use--fair-play)
 
 </div>
 
